@@ -49,10 +49,11 @@
 
 ### Let's Connect
 
-- 🎥 YouTube: [Ahmed Dev Lab](https://www.youtube.com/@AhmedDevLab)
-- 💻 GitHub: [AhmedMustafaElshennawy](https://github.com/AhmedMustafaElshennawy)
 
----
+- 💼 LinkedIn: [Ahmed Mustafa](https://www.linkedin.com/in/ahmed-elshennawy-31065429a/)
+- 💻 GitHub: [AhmedMustafaElshennawy](https://github.com/AhmedMustafaElshennawy)
+- 🎥 YouTube: [Ahmed Dev Lab](https://www.youtube.com/@AhmedDevLab)
+
 
 <p align="center">
   <i>Think. Build. Learn. Repeat.</i>
