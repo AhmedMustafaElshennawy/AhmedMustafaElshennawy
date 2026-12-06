@@ -8,9 +8,7 @@ Building real-world backend systems and exploring scalable software architecture
 
 <br/>
 
-[![GitHub](https://img.shields.io/badge/GitHub-AhmedMustafaElshennawy-181717?style=flat-square&logo=github)](https://github.com/AhmedMustafaElshennawy)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Ahmed%20Mustafa-0A66C2?style=flat-square&logo=linkedin)](https://www.linkedin.com/in/ahmed-elshennawy-31065429a/)
-[![YouTube](https://img.shields.io/badge/YouTube-Ahmed%20Dev%20Lab-FF0000?style=flat-square&logo=youtube)](https://www.youtube.com/@AhmedDevLab)
 
 </div>
 
@@ -26,14 +24,15 @@ Building real-world backend systems and exploring scalable software architecture
 
 ## 🛠️ Tech Stack
 
-| Category | Technologies |
+| Category | Technologies & Concepts |
 | :--- | :--- |
-| **Backend** | C#, .NET, ASP.NET Core, REST APIs, MediatR |
-| **Architecture** | Clean Architecture, Domain-Driven Design (DDD), CQRS, Modular Monoliths |
-| **Databases** | SQL Server, PostgreSQL, MongoDB, Redis |
-| **Data Access** | Entity Framework Core, Dapper |
-| **DevOps & Tools** | Docker, Git, CI/CD |
-| **Auth & Security** | ASP.NET Core Identity, JWT, Role-Based Authorization |
+| **Languages** | C#, C++, SQL (T-SQL, PL/pgSQL) |
+| **Backend & Frameworks** | .NET 8 / .NET Core, ASP.NET Core Web API, RESTful APIs, Entity Framework Core, Dapper, LINQ, Mapster, Quartz.NET |
+| **Architecture & Practices** | Clean Architecture, Domain-Driven Design (DDD), CQRS, MediatR, Modular Monoliths, Repository Pattern, SOLID, OOP, Agile / Scrum |
+| **Databases & Caching** | Microsoft SQL Server, PostgreSQL, MongoDB, Redis |
+| **Auth & Security** | ASP.NET Core Identity, JWT, Keycloak, Role-Based Access Control (RBAC) |
+| **Cloud, DevOps & Tools** | Microsoft Azure (App Service, Azure SQL, Blob Storage), Docker, Docker Compose, Git, GitHub, CI/CD, Postman, Swagger / OpenAPI |
+| **Testing & Core CS** | Unit Testing (xUnit, Moq), Data Structures, Algorithms, Problem Solving |
 
 ---
 
