@@ -1,16 +1,59 @@
-## Hi there 👋
 
-<!--
-**AhmedMustafaElshennawy/AhmedMustafaElshennawy** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<h1 align="center">Hi, I'm Ahmed Mustafa 👋</h1>
 
-Here are some ideas to get you started:
+<h3 align="center">
+  .NET Backend Developer | Software Engineering
+</h3>
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+<p align="center">
+  Building real-world backend systems and exploring
+  software architecture.
+</p>
+
+---
+
+### About Me
+
+- 💻 Focused on backend development with ASP.NET Core.
+- 🏗️ Interested in building scalable and maintainable applications.
+- 🔍 Exploring Domain-Driven Design, CQRS, and Modular Monoliths.
+- 🚀 Working on real-world SaaS applications.
+- 📚 Continuously improving my software engineering fundamentals.
+
+### What I Work With
+
+- **Backend:** C#, .NET, ASP.NET Core, REST APIs, MediatR
+- **Architecture:** Clean Architecture, DDD, CQRS
+- **Databases:** SQL Server, PostgreSQL, MongoDB, Redis
+- **Data Access:** Entity Framework Core, Dapper
+- **Infrastructure:** Docker, Git, CI/CD
+- **Security:** ASP.NET Core Identity, JWT, Role-Based Authorization
+
+### Featured Projects
+
+- **[ShiftSwift](https://github.com/AhmedMustafaElshennawy/ShiftSwift)**
+  A recruitment and job-search platform built with .NET.
+
+- **[EcommerceAPI](https://github.com/AhmedMustafaElshennawy/EcommerceAPI)**
+  An e-commerce backend built with ASP.NET Core and Clean Architecture.
+
+- **[ToDoList](https://github.com/AhmedMustafaElshennawy/ToDoList)**
+  A task management API with authentication and authorization.
+
+### Currently Exploring
+
+- Domain-Driven Design and Modular Monolith Architecture
+- Database design and performance optimization
+- Distributed systems and background processing
+- Building production-ready SaaS applications
+
+### Let's Connect
+
+- 🎥 YouTube: [Ahmed Dev Lab](https://www.youtube.com/@AhmedDevLab)
+- 💻 GitHub: [AhmedMustafaElshennawy](https://github.com/AhmedMustafaElshennawy)
+
+---
+
+<p align="center">
+  <i>Think. Build. Learn. Repeat.</i>
+</p>
