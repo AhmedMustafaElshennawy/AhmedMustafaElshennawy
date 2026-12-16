@@ -32,23 +32,7 @@
 
 ## Tech Stack
 
-**Languages**<br/>
-<img src="assets/stack-languages.svg" alt="Languages"/>
-
-**Backend**<br/>
-<img src="assets/stack-backend.svg" alt="Backend"/>
-
-**Databases**<br/>
-<img src="assets/stack-databases.svg" alt="Databases"/>
-
-**Cloud**<br/>
-<img src="assets/stack-cloud.svg" alt="Cloud"/>
-
-**DevOps & Tools**<br/>
-<img src="assets/stack-devops.svg" alt="DevOps & Tools"/>
-
-**Architecture & Practices**<br/>
-`Clean Architecture` `DDD` `CQRS` `Modular Monolith` `SOLID` `Design Patterns` `CI/CD` `xUnit` `Moq` `Serilog`
+<img src="assets/tech-stack.svg" alt="Tech Stack" width="100%"/>
 
 <br/>
 
