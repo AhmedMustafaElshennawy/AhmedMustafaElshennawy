@@ -43,7 +43,7 @@
     <td width="33%" valign="top">
       <h4>ShiftSwift</h4>
       <p>Recruitment and job search platform connecting job seekers and companies through recruitment workflows.</p>
-      <p><code>ASP.NET Core</code> <code>Clean Architecture</code> <code>EF Core</code> <code>SignalR</code> <code>Azure</code></p>
+      <p><code>ASP.NET Core</code> <code>Clean Architecture</code> <code>EF Core</code> <code>Azure</code></p>
       <a href="https://github.com/AhmedMustafaElshennawy/ShiftSwift">View repository →</a>
     </td>
     <td width="33%" valign="top">
