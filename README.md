@@ -25,7 +25,9 @@
 - Authentication, authorization, and application security
 - Building SaaS applications and real-world backend systems
 <br/>
+
 ## Tech Stack
+
 <img src="assets/tech-stack.svg" alt="Tech Stack" width="100%"/>
 <br/>
 
