@@ -69,5 +69,4 @@
 - Docker, Linux, and self-hosted infrastructure
 
 <br/>
-
 <p align="center"><i>Think. Build. Learn. Repeat.</i></p>
