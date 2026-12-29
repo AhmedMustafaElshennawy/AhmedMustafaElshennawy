@@ -64,7 +64,7 @@
 - Database internals, indexing, and query optimization
 - Distributed systems and background processing
 - OAuth 2.0 and OpenID Connect
-- Docker, Linux, and self-hosted infrastructure
+<!-- - Docker, Linux, and self-hosted infrastructure -->
 
 <br/>
 <p align="center"><i>Think. Build. Learn. Repeat.</i></p>
